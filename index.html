@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus Garden</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <div class="brand">
+          <span class="dot"></span>
+          <span class="name">Focus Garden</span>
+        </div>
+        <div class="mode-pill" id="mode-pill">Focus 25</div>
+      </header>
+
+      <section class="stage">
+        <div class="countdown" id="countdown">Ready?</div>
+        <div class="timer" id="timer">25:00</div>
+        <button class="primary" id="start-btn">Focus</button>
+        <div class="status" id="status">Press start when you feel stuck.</div>
+      </section>
+
+      <section class="controls">
+        <div class="panel">
+          <h2>Modes</h2>
+          <div class="mode-grid" id="mode-grid">
+            <button class="chip active" data-focus="25" data-break="5">Classic 25 / 5</button>
+            <button class="chip" data-focus="15" data-break="3">Short 15 / 3</button>
+            <button class="chip" data-focus="45" data-break="10">Deep 45 / 10</button>
+          </div>
+          <p class="hint">Switch anytime. Timer resets to the selected mode.</p>
+        </div>
+        <div class="panel">
+          <h2>Soundscape</h2>
+          <div class="sound-grid">
+            <div class="sound-header">
+              <div>
+                <p class="eyebrow">Master</p>
+                <p class="sound-title">Background audio</p>
+              </div>
+              <label class="switch">
+                <input type="checkbox" id="music-toggle" />
+                <span class="slider"></span>
+                <span class="switch-label">Off</span>
+              </label>
+            </div>
+            <div class="sound-options">
+              <label class="option">
+                <input type="checkbox" value="lofi" />
+                <span>Lo-fi Pulse</span>
+              </label>
+              <label class="option">
+                <input type="checkbox" value="ambient" />
+                <span>Soft Ambient</span>
+              </label>
+              <label class="option">
+                <input type="checkbox" value="brown" />
+                <span>Brown Noise</span>
+              </label>
+              <label class="option">
+                <input type="checkbox" value="nature" />
+                <span>Nature Blend</span>
+              </label>
+            </div>
+            <div class="status small" id="sound-status">Choose one or more styles.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
